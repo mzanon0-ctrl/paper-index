@@ -1,0 +1,8 @@
+# Template for a dedicated client-only Tor process on a disposable Linux host.
+# The static reader never needs access to HiddenServiceDir.
+SocksPort 0
+ORPort 0
+ExitRelay 0
+HiddenServiceDir /var/lib/tor/paper-index/
+HiddenServiceVersion 3
+HiddenServicePort 80 unix:/run/paper-index/pages.sock
